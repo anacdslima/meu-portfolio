@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificados — Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="cabecalho-perfil">
+            <img src="imagens/minha-foto.jpg" alt="Minha foto" class="foto-perfil pequena">
+            <div>
+                <h1>Seu Nome Completo</h1>
+                <p class="descricao">Desenvolvedor Front-end no Programa Trilhas</p>
+            </div>
+        </div>
+
+        <div class="conteudo">
+            <h2>Meus Certificados</h2>
+            <p>Acesse meus certificados pela pasta abaixo:</p>
+            
+            <a href="https://drive.google.com/" target="_blank" class="botao">📁 Abrir pasta de certificados</a>
+            
+            <p class="dica">Em breve adicionarei mais certificados aqui!</p>
+            
+            <a href="index.html" class="botao voltar">← Voltar</a>
+        </div>
+    </div>
+</body>
+</html>
