@@ -1,212 +1,91 @@
 
-/* CONFIGURAÇÕES GERAIS */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html lang="pt-BR">
 
-html {
-    scroll-behavior: smooth;
-}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: #ffffff;
-    background-color: #17251c;
-}
+    <meta name="description" content="Portfólio de Ana Caroline, estudante de desenvolvimento Front-end.">
 
-/* CABEÇALHO */
-.cabecalho {
-    width: 100%;
-    padding: 22px 8%;
-    background-color: rgba(15, 25, 19, 0.95);
-}
+    <title>Ana Caroline | Meu Portfólio</title>
 
-.navegacao {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
+    <link rel="stylesheet" href="style.css">
+</head>
 
-.logo {
-    color: #f5c542;
-    font-size: 24px;
-    font-weight: bold;
-    text-decoration: none;
-}
+<body>
 
-.menu {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 25px;
-}
+    <header class="cabecalho">
+        <nav class="navegacao">
 
-.menu a {
-    color: white;
-    text-decoration: none;
-    font-size: 15px;
-    transition: 0.3s;
-}
+            <a href="index.html" class="logo">Ana Caroline</a>
 
-.menu a:hover {
-    color: #f5c542;
-}
+            <div class="menu">
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre mim</a>
+                <a href="projetos.html">Projetos</a>
+                <a href="certificados.html">Certificados</a>
+            </div>
 
-/* APRESENTAÇÃO INICIAL */
-.hero {
-    min-height: 85vh;
-    display: flex;
-    align-items: center;
-    padding: 70px 8%;
+        </nav>
+    </header>
 
-    background:
-        linear-gradient(
-            rgba(0, 0, 0, 0.60),
-            rgba(0, 0, 0, 0.75)
-        ),
-        url("imagens/projeto1.jpg.jpeg");
+    <main>
 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
+        <section class="hero">
 
-.hero-conteudo {
-    max-width: 750px;
-}
+            <div class="hero-conteudo">
 
-.destaque {
-    color: #f5c542;
-    font-size: 14px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 20px;
-}
+                <p class="destaque">
+                    BEM-VINDO(A) AO MEU PORTFÓLIO
+                </p>
 
-.hero h1 {
-    font-size: 48px;
-    margin-bottom: 15px;
-    line-height: 1.2;
-}
+                <h1>
+                    Olá, eu sou <span>Ana Caroline!</span>
+                </h1>
 
-.hero h1 span {
-    color: #f5c542;
-}
+                <h2>
+                    Estudante de Desenvolvimento Front-end
+                </h2>
 
-.hero h2 {
-    font-size: 22px;
-    margin-bottom: 20px;
-    font-weight: normal;
-}
+                <p>
+                    Estou construindo minha trajetória na área da
+                    tecnologia por meio do Programa Trilhas.
+                    Aqui compartilho meus projetos, conhecimentos
+                    e aprendizados no desenvolvimento web.
+                </p>
 
-.hero-conteudo > p:not(.destaque) {
-    font-size: 17px;
-    line-height: 1.8;
-    margin-bottom: 30px;
-}
+                <div class="botoes">
 
-/* BOTÕES */
-.botoes {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-}
+                    <a href="projetos.html" class="botao">
+                        Conheça meus projetos
+                    </a>
 
-.botao {
-    display: inline-block;
-    padding: 14px 22px;
-    background-color: #dba91e;
-    color: #17251c;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 6px;
-    transition: 0.3s;
-}
+                    <a href="sobre.html" class="botao botao-secundario">
+                        Sobre mim
+                    </a>
 
-.botao:hover {
-    background-color: #f5c542;
-    transform: translateY(-3px);
-}
+                </div>
 
-.botao-secundario {
-    background-color: transparent;
-    border: 2px solid #f5c542;
-    color: white;
-}
+                <div class="redes-sociais">
 
-/* REDES SOCIAIS */
-.redes-sociais {
-    display: flex;
-    gap: 25px;
-    margin-top: 30px;
-}
+                    <a href="https://github.com/anacdslima" target="_blank">
+                        Meu GitHub
+                    </a>
 
-.redes-sociais a {
-    color: #ffffff;
-    text-decoration: none;
-    font-weight: bold;
-}
+                </div>
 
-.redes-sociais a:hover {
-    color: #f5c542;
-}
+            </div>
 
-/* RODAPÉ */
-footer {
-    text-align: center;
-    padding: 22px;
-    background-color: #101a13;
-    color: #cccccc;
-    font-size: 14px;
-}
+        </section>
 
-/* RESPONSIVIDADE */
-@media (max-width: 768px) {
+    </main>
 
-    .cabecalho {
-        padding: 20px 5%;
-    }
+    <footer>
+        <p>
+            © 2026 Ana Caroline | Desenvolvido com HTML e CSS.
+        </p>
+    </footer>
 
-    .navegacao {
-        flex-direction: column;
-    }
-
-    .menu {
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .menu a {
-        font-size: 13px;
-    }
-
-    .hero {
-        min-height: 85vh;
-        padding: 55px 6%;
-        background-position: center;
-    }
-
-    .hero h1 {
-        font-size: 34px;
-    }
-
-    .hero h2 {
-        font-size: 19px;
-    }
-
-    .hero-conteudo > p:not(.destaque) {
-        font-size: 15px;
-    }
-
-    .botoes {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .redes-sociais {
-        margin-top: 25px;
-    }
-}
+</body>
+</html>
